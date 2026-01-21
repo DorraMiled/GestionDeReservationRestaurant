@@ -191,18 +191,5 @@ php artisan view:cache
 composer install --optimize-autoloader --no-dev
 ```
 
-## 📝 License
 
-Ce projet est sous license MIT.
 
-## 👥 Contribution
-
-Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou soumettre une pull request.
-
-## 📞 Support
-
-Pour toute question ou problème, veuillez ouvrir une issue sur le repository.
-
----
-
-Développé avec ❤️ en utilisant Laravel
